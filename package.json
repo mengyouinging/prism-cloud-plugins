@@ -1,0 +1,8 @@
+{
+  "name": "prism-cloud-plugins",
+  "version": "0.2.0-dev",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test"},
+  "engines": {"node": ">=24"}
+}
