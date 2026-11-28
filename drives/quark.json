@@ -1,0 +1,10 @@
+{
+  "id": "quark",
+  "name": "夸克",
+  "enabled": false,
+  "share_hosts": [
+    "pan.quark.cn"
+  ],
+  "threads": 8,
+  "direct_hosts": []
+}

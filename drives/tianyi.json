@@ -1,0 +1,10 @@
+{
+  "id": "tianyi",
+  "name": "天翼",
+  "enabled": false,
+  "share_hosts": [
+    "cloud.189.cn"
+  ],
+  "threads": 8,
+  "direct_hosts": []
+}

@@ -1,0 +1,10 @@
+{
+  "id": "baidu",
+  "name": "百度",
+  "enabled": false,
+  "share_hosts": [
+    "pan.baidu.com"
+  ],
+  "threads": 8,
+  "direct_hosts": []
+}

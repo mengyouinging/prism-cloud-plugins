@@ -1,0 +1,11 @@
+{
+  "id": "ali",
+  "name": "阿里",
+  "enabled": false,
+  "share_hosts": [
+    "www.alipan.com",
+    "www.aliyundrive.com"
+  ],
+  "threads": 16,
+  "direct_hosts": []
+}

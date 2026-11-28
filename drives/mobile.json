@@ -1,0 +1,10 @@
+{
+  "id": "mobile",
+  "name": "中国移动",
+  "enabled": false,
+  "share_hosts": [
+    "caiyun.139.com"
+  ],
+  "threads": 8,
+  "direct_hosts": []
+}

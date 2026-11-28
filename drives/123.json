@@ -1,0 +1,10 @@
+{
+  "id": "123",
+  "name": "123",
+  "enabled": false,
+  "share_hosts": [
+    "www.123pan.com"
+  ],
+  "threads": 8,
+  "direct_hosts": []
+}

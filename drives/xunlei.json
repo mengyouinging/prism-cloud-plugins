@@ -1,0 +1,10 @@
+{
+  "id": "xunlei",
+  "name": "迅雷",
+  "enabled": false,
+  "share_hosts": [
+    "pan.xunlei.com"
+  ],
+  "threads": 8,
+  "direct_hosts": []
+}
