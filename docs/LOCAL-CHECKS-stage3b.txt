@@ -1,0 +1,8 @@
+PASS: Node 22.16.0 syntax check for new/replacement .mjs files.
+PASS: 2 new Node test cases (local simulated OpenList HTTP and explicit handoff validation).
+PASS: packaging in synthetic fixture of eight Stage 3A drive configs and lock metadata:
+      ZIP digest matches manifest, deterministic repeat build, content-based version changes,
+      approved direct host appears in candidate manifest.
+NOT RUN: existing full repository test suite (actual checkout not available locally),
+         Node 24 CI, Windows PowerShell diagnostic, live cloud service, Prism actual download.
+No account tokens, live URLs or screenshots used.
