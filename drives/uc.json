@@ -1,0 +1,10 @@
+{
+  "id": "uc",
+  "name": "UC",
+  "enabled": false,
+  "share_hosts": [
+    "drive.uc.cn"
+  ],
+  "threads": 8,
+  "direct_hosts": []
+}
